@@ -1,0 +1,17 @@
+{
+  "id": "exec-lens",
+  "title": "Exec Lens",
+  "category": "planning-launch-operations",
+  "summary": "One product document. Three useful perspectives.",
+  "useCase": "Read a PRD, launch brief or spec as a short executive brief, a sales FAQ and a legal/risk view, with every result traced to its source paragraph.",
+  "output": "Three extractive document views, source links, an HTML report, SVG share card, badge and a Chrome side panel.",
+  "platform": "Node CLI + Chrome extension",
+  "type": "tool",
+  "rank": -59,
+  "helpers": [],
+  "image": "assets/tools/exec-lens-900.webp",
+  "imageAlt": "Conceptual editorial cover for Exec Lens.",
+  "repository": "https://github.com/yashkkapilesh/exec-lens",
+  "download": "downloads/tools/exec-lens-source.zip",
+  "page": "resources/exec-lens.html"
+}

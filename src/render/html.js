@@ -1,3 +1,4 @@
+import { enhanceHtml } from './presentation.js';
 // Self-contained HTML report (no JavaScript, strict CSP). Layout: a rose band
 // with the finding and key figures, the document drawn as an optician's eye
 // chart, a phoropter that selects the three lenses, then each lens in full and
@@ -37,7 +38,7 @@ export function phoropterSvg(lenses) {
  * @param {import('../core/lens.js').Analysis} a
  * @param {{ version?: string, llm?: { lines: string[], provider: string } | null }} [opts]
  */
-export function renderHtml(a, opts = {}) {
+function raw_renderHtml(a, opts = {}) {
   const chart = chartModel(a);
   const execRefs = new Set(a.exec.lines.map((l) => l.ref.sentence));
   /** @type {Map<string, import('../core/lens.js').RiskClause>} */
@@ -324,3 +325,5 @@ table,thead,tbody,tr,td,tbody th{display:block;width:auto!important}thead{displa
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.band{-webkit-print-color-adjust:exact;print-color-adjust:exact}.fine{max-height:none}}
 `;
+
+export function renderHtml(...args) { return enhanceHtml(raw_renderHtml(...args)); }
