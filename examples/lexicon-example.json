@@ -1,0 +1,10 @@
+{
+  "risk": [
+    { "category": "privacy", "terms": ["recordings", "transcripts"], "weight": 2, "why": "Meeting recordings can contain anyone's personal data." },
+    { "category": "claims", "terms": ["most accurate"], "weight": 2.5, "why": "Comparative claim with no benchmark." }
+  ],
+  "faq": [
+    { "question": "Which languages does it support?", "terms": ["english", "spanish", "languages"] }
+  ],
+  "decision": ["greenlight"]
+}

@@ -1,0 +1,36 @@
+name: New lexicon term or FAQ question
+description: Propose a risk term, a sales FAQ question or an exec-brief signal
+labels: [lexicon]
+body:
+  - type: dropdown
+    id: lens
+    attributes:
+      label: Lens
+      options: [Legal and risk term, Sales FAQ question, Exec brief signal]
+    validations:
+      required: true
+  - type: textarea
+    id: terms
+    attributes:
+      label: Terms or pattern
+      description: Words or phrases to match. exec-lens is deterministic, so this must be a word list or regex.
+    validations:
+      required: true
+  - type: textarea
+    id: positive
+    attributes:
+      label: Sentences that should match
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: negative
+    attributes:
+      label: Sentences that must NOT match
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters (for risk terms, the question legal would ask)

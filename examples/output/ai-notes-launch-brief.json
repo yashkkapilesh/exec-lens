@@ -1,0 +1,646 @@
+{
+  "tool": "exec-lens",
+  "title": "AI meeting notes, launch brief",
+  "source": {
+    "name": "ai-notes-launch-brief.md",
+    "format": "markdown",
+    "words": 372,
+    "sentences": 21,
+    "paragraphs": 19,
+    "readingSeconds": 94,
+    "truncated": false,
+    "keyTerms": [
+      "workspaces",
+      "access",
+      "early",
+      "call",
+      "meeting"
+    ]
+  },
+  "finding": {
+    "title": "372 words down to 3 lines",
+    "context": "The exec brief keeps 60 of 372 words (6x shorter). Sales gets 9 of 10 answers; legal gets 6 clauses to check, 1 of them high."
+  },
+  "exec": {
+    "lines": [
+      {
+        "role": "what",
+        "label": "What",
+        "text": "We recommend launching AI meeting notes to all Pro and Business workspaces in Q2 2027 as a paid add-on at $8 per seat per month.",
+        "source": "We recommend launching AI meeting notes to all Pro and Business workspaces in Q2 2027 as a paid add-on at $8 per seat per month.",
+        "ref": {
+          "para": "p3",
+          "sentence": "s3.1",
+          "line": 9,
+          "section": "TL;DR"
+        },
+        "score": 1.62
+      },
+      {
+        "role": "why",
+        "label": "Why",
+        "text": "Teams spend an average of 41 minutes a week writing up meetings, and early access customers cut that to 9 minutes.",
+        "source": "Teams spend an average of 41 minutes a week writing up meetings, and early access customers cut that to 9 minutes.",
+        "ref": {
+          "para": "p3",
+          "sentence": "s3.2",
+          "line": 9,
+          "section": "TL;DR"
+        },
+        "score": 1.47
+      },
+      {
+        "role": "ask",
+        "label": "Ask",
+        "text": "We need sign-off on the pricing and on the data policy by 20 January.",
+        "source": "We need sign-off on the pricing and on the data policy by 20 January.",
+        "ref": {
+          "para": "p3",
+          "sentence": "s3.3",
+          "line": 9,
+          "section": "TL;DR"
+        },
+        "score": 1.08
+      }
+    ],
+    "words": 60,
+    "readingSeconds": 15,
+    "ratio": 6
+  },
+  "sales": {
+    "items": [
+      {
+        "id": "what",
+        "question": "What is it, in one line?",
+        "answer": "We recommend launching AI meeting notes to all Pro and Business workspaces in Q2 2027 as a paid add-on at $8 per seat per month.",
+        "source": "We recommend launching AI meeting notes to all Pro and Business workspaces in Q2 2027 as a paid add-on at $8 per seat per month.",
+        "ref": {
+          "para": "p3",
+          "sentence": "s3.1",
+          "line": 9,
+          "section": "TL;DR"
+        },
+        "confidence": 100
+      },
+      {
+        "id": "who",
+        "question": "Who is it for?",
+        "answer": "It is aimed at team leads and project managers in Pro and Business workspaces who run more than five recurring meetings a week.",
+        "source": "It is aimed at team leads and project managers in Pro and Business workspaces who run more than five recurring meetings a week.",
+        "ref": {
+          "para": "p7",
+          "sentence": "s7.1",
+          "line": 17,
+          "section": "Who it is for"
+        },
+        "confidence": 94
+      },
+      {
+        "id": "problem",
+        "question": "What problem does it solve?",
+        "answer": "The most common complaint was that summaries sometimes attributed a decision to the wrong person.",
+        "source": "The most common complaint was that summaries sometimes attributed a decision to the wrong person.",
+        "ref": {
+          "para": "p9",
+          "sentence": "s9.3",
+          "line": 21,
+          "section": "Evidence"
+        },
+        "confidence": 65
+      },
+      {
+        "id": "change",
+        "question": "What changes for customers?",
+        "answer": "The assistant transcribes audio in real time and generates notes within 30 seconds of the meeting ending.",
+        "source": "The assistant transcribes audio in real time and generates notes within 30 seconds of the meeting ending.",
+        "ref": {
+          "para": "p11",
+          "sentence": "s11.1",
+          "line": 25,
+          "section": "How it works"
+        },
+        "confidence": 53
+      },
+      {
+        "id": "when",
+        "question": "When is it available?",
+        "answer": "Early access ends on 31 March.",
+        "source": "Early access ends on 31 March.",
+        "ref": {
+          "para": "p19",
+          "sentence": "s19.1",
+          "line": 41,
+          "section": "Launch plan"
+        },
+        "confidence": 87
+      },
+      {
+        "id": "price",
+        "question": "How much does it cost?",
+        "answer": "The add-on costs $8 per seat per month and renews automatically with the workspace plan.",
+        "source": "The add-on costs $8 per seat per month and renews automatically with the workspace plan.",
+        "ref": {
+          "para": "p13",
+          "sentence": "s13.1",
+          "line": 29,
+          "section": "Pricing and packaging"
+        },
+        "confidence": 95
+      },
+      {
+        "id": "works-with",
+        "question": "Does it work with the tools customers already use?",
+        "answer": "It works with Zoom, Google Meet and Microsoft Teams, and it syncs action items to Jira and Asana.",
+        "source": "It works with Zoom, Google Meet and Microsoft Teams, and it syncs action items to Jira and Asana.",
+        "ref": {
+          "para": "p5",
+          "sentence": "s5.2",
+          "line": 13,
+          "section": "What it is"
+        },
+        "confidence": 63
+      },
+      {
+        "id": "results",
+        "question": "What results can customers expect?",
+        "answer": "Teams spend an average of 41 minutes a week writing up meetings, and early access customers cut that to 9 minutes.",
+        "source": "Teams spend an average of 41 minutes a week writing up meetings, and early access customers cut that to 9 minutes.",
+        "ref": {
+          "para": "p3",
+          "sentence": "s3.2",
+          "line": 9,
+          "section": "TL;DR"
+        },
+        "confidence": 79
+      },
+      {
+        "id": "not",
+        "question": "What does it not do yet?",
+        "answer": "The feature does not support in-person meetings, phone calls or languages other than English and Spanish.",
+        "source": "The feature does not support in-person meetings, phone calls or languages other than English and Spanish.",
+        "ref": {
+          "para": "p17",
+          "sentence": "s17.1",
+          "line": 37,
+          "section": "Not in this release"
+        },
+        "confidence": 58
+      },
+      {
+        "id": "safe",
+        "question": "Is customer data safe?",
+        "answer": null,
+        "source": null,
+        "ref": null,
+        "confidence": 0
+      }
+    ],
+    "answered": 9,
+    "total": 10,
+    "gaps": [
+      "Is customer data safe?"
+    ]
+  },
+  "legal": {
+    "clauses": [
+      {
+        "severity": "high",
+        "score": 3.5,
+        "category": "ai",
+        "label": "AI and automation",
+        "categories": [
+          "privacy",
+          "ai"
+        ],
+        "terms": [
+          "opt-out",
+          "use customer transcripts to train"
+        ],
+        "why": [
+          "Depends on consent or marketing permission.",
+          "Customer content may train a model."
+        ],
+        "text": "We plan to use customer transcripts to train our summarisation models, with an opt-out in workspace settings.",
+        "ref": {
+          "para": "p11",
+          "sentence": "s11.3",
+          "line": 25,
+          "section": "How it works"
+        },
+        "mitigated": false
+      },
+      {
+        "severity": "medium",
+        "score": 3,
+        "category": "billing",
+        "label": "Pricing and billing",
+        "categories": [
+          "billing"
+        ],
+        "terms": [
+          "renews automatically"
+        ],
+        "why": [
+          "Automatic charges or renewals."
+        ],
+        "text": "The add-on costs $8 per seat per month and renews automatically with the workspace plan.",
+        "ref": {
+          "para": "p13",
+          "sentence": "s13.1",
+          "line": 29,
+          "section": "Pricing and packaging"
+        },
+        "mitigated": false
+      },
+      {
+        "severity": "medium",
+        "score": 2.5,
+        "category": "ai",
+        "label": "AI and automation",
+        "categories": [
+          "ai"
+        ],
+        "terms": [
+          "AI"
+        ],
+        "why": [
+          "Uses AI."
+        ],
+        "text": "We recommend launching AI meeting notes to all Pro and Business workspaces in Q2 2027 as a paid add-on at $8 per seat per month.",
+        "ref": {
+          "para": "p3",
+          "sentence": "s3.1",
+          "line": 9,
+          "section": "TL;DR"
+        },
+        "mitigated": false
+      },
+      {
+        "severity": "medium",
+        "score": 2.5,
+        "category": "privacy",
+        "label": "Personal data",
+        "categories": [
+          "privacy"
+        ],
+        "terms": [
+          "kept indefinitely"
+        ],
+        "why": [
+          "Sets how long data is kept."
+        ],
+        "text": "Recordings and transcripts are kept indefinitely unless an admin deletes them.",
+        "ref": {
+          "para": "p11",
+          "sentence": "s11.2",
+          "line": 25,
+          "section": "How it works"
+        },
+        "mitigated": false
+      },
+      {
+        "severity": "medium",
+        "score": 2.5,
+        "category": "billing",
+        "label": "Pricing and billing",
+        "categories": [
+          "commitments",
+          "billing"
+        ],
+        "terms": [
+          "contracts",
+          "price increase"
+        ],
+        "why": [
+          "Touches contracts or terms.",
+          "Changes what existing customers pay."
+        ],
+        "text": "Existing Business customers on annual contracts will be moved to the new plan at renewal with the add-on included and a price increase of 6%.",
+        "ref": {
+          "para": "p13",
+          "sentence": "s13.2",
+          "line": 29,
+          "section": "Pricing and packaging"
+        },
+        "mitigated": false
+      },
+      {
+        "severity": "medium",
+        "score": 2.5,
+        "category": "claims",
+        "label": "Claims and promises",
+        "categories": [
+          "claims"
+        ],
+        "terms": [
+          "100%",
+          "the most accurate"
+        ],
+        "why": [
+          "Absolute wording reads as a guarantee.",
+          "Superlative claim needs proof."
+        ],
+        "text": "Marketing wants to call it the most accurate meeting assistant on the market and to promise 100% of action items captured.",
+        "ref": {
+          "para": "p15",
+          "sentence": "s15.1",
+          "line": 33,
+          "section": "Positioning"
+        },
+        "mitigated": false
+      }
+    ],
+    "high": 1,
+    "medium": 5,
+    "low": 0,
+    "score": 73,
+    "questions": [
+      {
+        "category": "ai",
+        "label": "AI and automation",
+        "question": "Is customer content used to train or prompt a model, and can customers opt out?"
+      },
+      {
+        "category": "billing",
+        "label": "Pricing and billing",
+        "question": "Do existing customers need notice of this pricing or billing change, and do contracts allow it?"
+      },
+      {
+        "category": "privacy",
+        "label": "Personal data",
+        "question": "What personal data is collected, on what legal basis, how long is it kept and who can see it?"
+      },
+      {
+        "category": "claims",
+        "label": "Claims and promises",
+        "question": "Can we prove this claim, and is it worded so it cannot be read as a guarantee?"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "kind": "heading",
+      "level": 1,
+      "line": 5,
+      "section": "AI meeting notes: launch brief",
+      "text": "AI meeting notes: launch brief",
+      "sentences": []
+    },
+    {
+      "id": "p2",
+      "kind": "heading",
+      "level": 2,
+      "line": 7,
+      "section": "TL;DR",
+      "text": "TL;DR",
+      "sentences": []
+    },
+    {
+      "id": "p3",
+      "kind": "para",
+      "level": 0,
+      "line": 9,
+      "section": "TL;DR",
+      "text": "We recommend launching AI meeting notes to all Pro and Business workspaces in Q2 2027 as a paid add-on at $8 per seat per month. Teams spend an average of 41 minutes a week writing up meetings, and early access customers cut that to 9 minutes. We need sign-off on the pricing and on the data policy by 20 January.",
+      "sentences": [
+        {
+          "id": "s3.1",
+          "text": "We recommend launching AI meeting notes to all Pro and Business workspaces in Q2 2027 as a paid add-on at $8 per seat per month."
+        },
+        {
+          "id": "s3.2",
+          "text": "Teams spend an average of 41 minutes a week writing up meetings, and early access customers cut that to 9 minutes."
+        },
+        {
+          "id": "s3.3",
+          "text": "We need sign-off on the pricing and on the data policy by 20 January."
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "kind": "heading",
+      "level": 2,
+      "line": 11,
+      "section": "What it is",
+      "text": "What it is",
+      "sentences": []
+    },
+    {
+      "id": "p5",
+      "kind": "para",
+      "level": 0,
+      "line": 13,
+      "section": "What it is",
+      "text": "AI meeting notes joins a call, records it, transcribes it and writes a summary with decisions and action items. It works with Zoom, Google Meet and Microsoft Teams, and it syncs action items to Jira and Asana.",
+      "sentences": [
+        {
+          "id": "s5.1",
+          "text": "AI meeting notes joins a call, records it, transcribes it and writes a summary with decisions and action items."
+        },
+        {
+          "id": "s5.2",
+          "text": "It works with Zoom, Google Meet and Microsoft Teams, and it syncs action items to Jira and Asana."
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "kind": "heading",
+      "level": 2,
+      "line": 15,
+      "section": "Who it is for",
+      "text": "Who it is for",
+      "sentences": []
+    },
+    {
+      "id": "p7",
+      "kind": "para",
+      "level": 0,
+      "line": 17,
+      "section": "Who it is for",
+      "text": "It is aimed at team leads and project managers in Pro and Business workspaces who run more than five recurring meetings a week.",
+      "sentences": [
+        {
+          "id": "s7.1",
+          "text": "It is aimed at team leads and project managers in Pro and Business workspaces who run more than five recurring meetings a week."
+        }
+      ]
+    },
+    {
+      "id": "p8",
+      "kind": "heading",
+      "level": 2,
+      "line": 19,
+      "section": "Evidence",
+      "text": "Evidence",
+      "sentences": []
+    },
+    {
+      "id": "p9",
+      "kind": "para",
+      "level": 0,
+      "line": 21,
+      "section": "Evidence",
+      "text": "In the early access programme, 212 workspaces used the feature for eight weeks. Weekly active use reached 64%, and 38% of admins asked about buying it for the whole company. The most common complaint was that summaries sometimes attributed a decision to the wrong person.",
+      "sentences": [
+        {
+          "id": "s9.1",
+          "text": "In the early access programme, 212 workspaces used the feature for eight weeks."
+        },
+        {
+          "id": "s9.2",
+          "text": "Weekly active use reached 64%, and 38% of admins asked about buying it for the whole company."
+        },
+        {
+          "id": "s9.3",
+          "text": "The most common complaint was that summaries sometimes attributed a decision to the wrong person."
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "kind": "heading",
+      "level": 2,
+      "line": 23,
+      "section": "How it works",
+      "text": "How it works",
+      "sentences": []
+    },
+    {
+      "id": "p11",
+      "kind": "para",
+      "level": 0,
+      "line": 25,
+      "section": "How it works",
+      "text": "The assistant transcribes audio in real time and generates notes within 30 seconds of the meeting ending. Recordings and transcripts are kept indefinitely unless an admin deletes them. We plan to use customer transcripts to train our summarisation models, with an opt-out in workspace settings. Notes are processed by a third-party speech vendor in the United States.",
+      "sentences": [
+        {
+          "id": "s11.1",
+          "text": "The assistant transcribes audio in real time and generates notes within 30 seconds of the meeting ending."
+        },
+        {
+          "id": "s11.2",
+          "text": "Recordings and transcripts are kept indefinitely unless an admin deletes them."
+        },
+        {
+          "id": "s11.3",
+          "text": "We plan to use customer transcripts to train our summarisation models, with an opt-out in workspace settings."
+        },
+        {
+          "id": "s11.4",
+          "text": "Notes are processed by a third-party speech vendor in the United States."
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "kind": "heading",
+      "level": 2,
+      "line": 27,
+      "section": "Pricing and packaging",
+      "text": "Pricing and packaging",
+      "sentences": []
+    },
+    {
+      "id": "p13",
+      "kind": "para",
+      "level": 0,
+      "line": 29,
+      "section": "Pricing and packaging",
+      "text": "The add-on costs $8 per seat per month and renews automatically with the workspace plan. Existing Business customers on annual contracts will be moved to the new plan at renewal with the add-on included and a price increase of 6%.",
+      "sentences": [
+        {
+          "id": "s13.1",
+          "text": "The add-on costs $8 per seat per month and renews automatically with the workspace plan."
+        },
+        {
+          "id": "s13.2",
+          "text": "Existing Business customers on annual contracts will be moved to the new plan at renewal with the add-on included and a price increase of 6%."
+        }
+      ]
+    },
+    {
+      "id": "p14",
+      "kind": "heading",
+      "level": 2,
+      "line": 31,
+      "section": "Positioning",
+      "text": "Positioning",
+      "sentences": []
+    },
+    {
+      "id": "p15",
+      "kind": "para",
+      "level": 0,
+      "line": 33,
+      "section": "Positioning",
+      "text": "Marketing wants to call it the most accurate meeting assistant on the market and to promise 100% of action items captured. We have no benchmark that supports either claim yet.",
+      "sentences": [
+        {
+          "id": "s15.1",
+          "text": "Marketing wants to call it the most accurate meeting assistant on the market and to promise 100% of action items captured."
+        },
+        {
+          "id": "s15.2",
+          "text": "We have no benchmark that supports either claim yet."
+        }
+      ]
+    },
+    {
+      "id": "p16",
+      "kind": "heading",
+      "level": 2,
+      "line": 35,
+      "section": "Not in this release",
+      "text": "Not in this release",
+      "sentences": []
+    },
+    {
+      "id": "p17",
+      "kind": "para",
+      "level": 0,
+      "line": 37,
+      "section": "Not in this release",
+      "text": "The feature does not support in-person meetings, phone calls or languages other than English and Spanish. Speaker names are not detected in calls with more than 12 participants.",
+      "sentences": [
+        {
+          "id": "s17.1",
+          "text": "The feature does not support in-person meetings, phone calls or languages other than English and Spanish."
+        },
+        {
+          "id": "s17.2",
+          "text": "Speaker names are not detected in calls with more than 12 participants."
+        }
+      ]
+    },
+    {
+      "id": "p18",
+      "kind": "heading",
+      "level": 2,
+      "line": 39,
+      "section": "Launch plan",
+      "text": "Launch plan",
+      "sentences": []
+    },
+    {
+      "id": "p19",
+      "kind": "para",
+      "level": 0,
+      "line": 41,
+      "section": "Launch plan",
+      "text": "Early access ends on 31 March. General availability follows on 14 April 2027, with a webinar and an in-app announcement for all eligible admins.",
+      "sentences": [
+        {
+          "id": "s19.1",
+          "text": "Early access ends on 31 March."
+        },
+        {
+          "id": "s19.2",
+          "text": "General availability follows on 14 April 2027, with a webinar and an in-app announcement for all eligible admins."
+        }
+      ]
+    }
+  ]
+}

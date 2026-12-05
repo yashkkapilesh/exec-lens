@@ -1,0 +1,79 @@
+exec-lens  guest-checkout-prd.md
+
+673 words down to 3 lines
+The exec brief keeps 60 of 673 words (11x shorter). Sales gets 10 of 10 answers;
+legal gets 11 clauses to check, 4 of them high.
+
+Exec brief                                           60 words, 15 s, 11x shorter
+  What   We will launch guest checkout to all web shoppers on 3 March 2027,   ¶4
+         so first-time buyers can pay without creating an account.
+  Why    Reduce checkout abandonment at the account step from 31% to 18%      ¶9
+         within 60 days of launch.
+  Ask    We are asking the leadership team to approve two extra engineers     ¶4
+         for Q1 and a decision on marketing consent by 15 December.
+
+Sales FAQ                                                      10 of 10 answered
+  What is it, in one line?
+         We will launch guest checkout to all web shoppers on 3 March 2027,   ¶4
+         so first-time buyers can pay without creating an account.
+  Who is it for?
+         Guest checkout is designed for first-time shoppers on the web       ¶14
+         store who want to buy once without committing to an account.
+  What problem does it solve?
+         Shoppers tell us in interviews that they "just want to buy the       ¶6
+         thing" and that being forced to sign up feels like a trap.
+  What changes for customers?
+         Shoppers can choose "Continue as guest" on the first checkout       ¶16
+         step.
+  When is it available?
+         We ship behind a feature flag to 10% of web traffic on 3 February,  ¶25
+         then to 50% on 17 February, and to all web shoppers on 3 March
+         2027.
+  How much does it cost?
+         Guest checkout is included in every plan at no extra charge.        ¶20
+  Does it work with the tools customers already use?
+         Guest checkout integrates with Stripe for card payments and with    ¶18
+         our existing Apple Pay and Google Pay buttons.
+  What results can customers expect?
+         Reduce checkout abandonment at the account step from 31% to 18%      ¶9
+         within 60 days of launch.
+  What does it not do yet?
+         We will not support split payments or gift cards for guests in      ¶28
+         phase 1.
+  Is customer data safe?
+         Card numbers are never stored by us; Stripe tokenizes them.         ¶23
+
+Legal and risk                                                11 clauses, 4 high
+  High   Security                                                          ¶31
+         “If the fraud partner is down, orders will fall back to manual review
+         within 4 business hours, which we will state as a guaranteed response
+         time on the help page.”
+  High   Personal data                                                     ¶22
+         “The marketing newsletter checkbox will be pre-ticked for guests, the
+         same as for account sign-ups today.”
+  High   Security                                                          ¶22
+         “Guest order data will be shared with our fraud-scoring partner to
+         check every transaction automatically.”
+  High   Claims and promises                                               ¶23
+         “The confirmation page will promise that guest checkout is always
+         secure and fully compliant with PCI DSS.”
+  Medium AI and automation                                                 ¶31
+         “We will automatically decline orders above $1,500 from guests
+         without human review.”
+  Medium Personal data                                                     ¶22
+         “We will store guest email addresses and delivery addresses for 24
+         months so shoppers can track orders and request returns.”
+  Low    Security                                                          ¶23
+         “Card numbers are never stored by us; Stripe tokenizes them.”
+  Low    Security                                                          ¶12
+         “Keep fraud and chargeback rates at or below today's 0.4%.”
+  Low    Personal data                                                     ¶16
+         “They enter an email address, a delivery address and a card, and pay
+         in three steps instead of five.”
+  Low    Personal data                                                     ¶17
+         “Guest orders appear in the order history if the shopper later
+         creates an account with the same email address.”
+  Low    Security                                                          ¶31
+         “Fraud could rise because guests have no account history.”
+
+Deterministic, local. github.com/yashkkapilesh/exec-lens

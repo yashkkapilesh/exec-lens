@@ -1,0 +1,6 @@
+{
+  "name": "exec-lens",
+  "description": "Read any PRD or spec through three lenses: a 3-line exec brief, a sales FAQ and a legal/risk view, each line linked to its source paragraph. Deterministic and local, no key needed. CLI, Chrome side panel for any page, HTML report and an eye-chart share card. Zero dependencies.",
+  "topics": ["product-management", "executive-summary", "summarization", "sales-enablement", "legal-review", "risk-assessment", "prd", "chrome-extension", "cli", "local-first", "nodejs", "business-analysis"],
+  "homepage": ""
+}

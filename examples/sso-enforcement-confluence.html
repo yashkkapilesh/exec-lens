@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head><title>SSO enforcement for Enterprise - Product - Confluence</title><style>body{font-family:sans-serif}</style><script>console.log('ignored')</script></head>
+<body>
+<nav>Spaces &gt; Product &gt; Specs</nav>
+<div id="main-content" class="wiki-content">
+<h1>SSO enforcement for Enterprise workspaces</h1>
+<p><strong>Status:</strong> Draft &middot; <strong>Owner:</strong> Identity team &middot; <strong>Target:</strong> Q1 2027</p>
+<h2>Overview</h2>
+<p>We propose letting Enterprise admins enforce single sign-on for every member of a workspace, so nobody can log in with a password once SSO is switched on. Security reviews are the top blocker in Enterprise deals: 17 of the 40 deals lost in 2026 cited missing SSO enforcement, worth about $2.9M in annual contract value. We ask for approval to start the build in January and a decision on the grace period by 10 December.</p>
+<h2>Background</h2>
+<p>Today admins can connect Okta or Azure AD, but members can still sign in with a password. Admins have to remove passwords by hand, and some have asked us to do it for them through support tickets.</p>
+<h2>Requirements</h2>
+<ul>
+<li>Admins can turn on enforcement from the security settings page.</li>
+<li>Members without an SSO identity are signed out within 24 hours and told how to get access.</li>
+<li>Guests and external collaborators are exempt unless the admin includes them.</li>
+<li>All active sessions and API tokens created with a password are revoked when enforcement starts.</li>
+</ul>
+<h2>Pricing</h2>
+<p>SSO enforcement is included in the Enterprise plan. Business customers who want it must upgrade; we will not sell it as a separate add-on.</p>
+<h2>Integrations</h2>
+<p>It works with Okta, Azure AD, Google Workspace and any SAML 2.0 provider. SCIM provisioning is out of scope for this release.</p>
+<h2>Success metrics</h2>
+<p>We expect to win back at least 25% of security-blocked deals and to reduce password reset tickets from Enterprise customers by 40% within two quarters.</p>
+<h2>Rollout</h2>
+<p>Beta for 15 design partners on 13 January, general availability on 24 February 2027.</p>
+<h2>Risks</h2>
+<p>Admins could lock themselves out. We will keep one break-glass owner account that can always sign in with a password and recovery codes. Support staff can impersonate an admin to fix a misconfigured provider. We will guarantee 99.95% uptime for SSO login and offer service credits if we miss it.</p>
+</div>
+<footer>Powered by Confluence</footer>
+</body>
+</html>

@@ -1,0 +1,66 @@
+exec-lens  ai-notes-launch-brief.md
+
+372 words down to 3 lines
+The exec brief keeps 60 of 372 words (6x shorter). Sales gets 9 of 10 answers;
+legal gets 6 clauses to check, 1 of them high.
+
+Exec brief                                            60 words, 15 s, 6x shorter
+  What   We recommend launching AI meeting notes to all Pro and Business      ¶3
+         workspaces in Q2 2027 as a paid add-on at $8 per seat per month.
+  Why    Teams spend an average of 41 minutes a week writing up meetings,     ¶3
+         and early access customers cut that to 9 minutes.
+  Ask    We need sign-off on the pricing and on the data policy by 20         ¶3
+         January.
+
+Sales FAQ                                                       9 of 10 answered
+  What is it, in one line?
+         We recommend launching AI meeting notes to all Pro and Business      ¶3
+         workspaces in Q2 2027 as a paid add-on at $8 per seat per month.
+  Who is it for?
+         It is aimed at team leads and project managers in Pro and Business   ¶7
+         workspaces who run more than five recurring meetings a week.
+  What problem does it solve?
+         The most common complaint was that summaries sometimes attributed    ¶9
+         a decision to the wrong person.
+  What changes for customers?
+         The assistant transcribes audio in real time and generates notes    ¶11
+         within 30 seconds of the meeting ending.
+  When is it available?
+         Early access ends on 31 March.                                      ¶19
+  How much does it cost?
+         The add-on costs $8 per seat per month and renews automatically     ¶13
+         with the workspace plan.
+  Does it work with the tools customers already use?
+         It works with Zoom, Google Meet and Microsoft Teams, and it syncs    ¶5
+         action items to Jira and Asana.
+  What results can customers expect?
+         Teams spend an average of 41 minutes a week writing up meetings,     ¶3
+         and early access customers cut that to 9 minutes.
+  What does it not do yet?
+         The feature does not support in-person meetings, phone calls or     ¶17
+         languages other than English and Spanish.
+  Is customer data safe?
+         Not in the source.
+
+Legal and risk                                                 6 clauses, 1 high
+  High   AI and automation                                                 ¶11
+         “We plan to use customer transcripts to train our summarisation
+         models, with an opt-out in workspace settings.”
+  Medium Pricing and billing                                               ¶13
+         “The add-on costs $8 per seat per month and renews automatically with
+         the workspace plan.”
+  Medium AI and automation                                                  ¶3
+         “We recommend launching AI meeting notes to all Pro and Business
+         workspaces in Q2 2027 as a paid add-on at $8 per seat per month.”
+  Medium Personal data                                                     ¶11
+         “Recordings and transcripts are kept indefinitely unless an admin
+         deletes them.”
+  Medium Pricing and billing                                               ¶13
+         “Existing Business customers on annual contracts will be moved to the
+         new plan at renewal with the add-on included and a price increase of
+         6%.”
+  Medium Claims and promises                                               ¶15
+         “Marketing wants to call it the most accurate meeting assistant on
+         the market and to promise 100% of action items captured.”
+
+Deterministic, local. github.com/yashkkapilesh/exec-lens

@@ -1,0 +1,25 @@
+{
+  "name": "exec-lens",
+  "version": "0.1.0",
+  "description": "Read any doc through three lenses: a 3-line exec brief, a sales FAQ and a legal/risk view, each line linked to its source paragraph. Deterministic, local, zero dependencies. CLI and Chrome extension.",
+  "type": "module",
+  "bin": { "exec-lens": "bin/exec-lens.js" },
+  "main": "./src/index.js",
+  "exports": { ".": "./src/index.js", "./package.json": "./package.json" },
+  "files": ["bin/", "src/", "examples/guest-checkout-prd.md", "examples/ai-notes-launch-brief.md", "examples/sso-enforcement-confluence.html", "examples/lexicon-example.json", "skill/", "README.md", "LICENSE", "CHANGELOG.md"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "lint": "node scripts/lint.js",
+    "sync": "node scripts/sync-extension.js",
+    "examples": "node scripts/build-examples.js",
+    "demo": "node bin/exec-lens.js --demo"
+  },
+  "keywords": ["product-management", "executive-summary", "summarization", "sales-enablement", "legal-review", "risk", "prd", "chrome-extension", "cli", "faq", "local-first"],
+  "author": "yashkkapilesh",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/yashkkapilesh/exec-lens.git" },
+  "bugs": { "url": "https://github.com/yashkkapilesh/exec-lens/issues" },
+  "homepage": "https://github.com/yashkkapilesh/exec-lens#readme",
+  "publishConfig": { "access": "public", "provenance": true }
+}

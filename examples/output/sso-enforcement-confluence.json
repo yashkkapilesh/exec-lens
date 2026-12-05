@@ -1,0 +1,609 @@
+{
+  "tool": "exec-lens",
+  "title": "SSO enforcement for Enterprise workspaces",
+  "source": {
+    "name": "sso-enforcement-confluence.html",
+    "format": "html",
+    "words": 322,
+    "sentences": 20,
+    "paragraphs": 21,
+    "readingSeconds": 81,
+    "truncated": false,
+    "keyTerms": [
+      "admins",
+      "password",
+      "sso",
+      "enforcement",
+      "enterprise"
+    ]
+  },
+  "finding": {
+    "title": "322 words down to 3 lines",
+    "context": "The exec brief keeps 75 of 322 words (4x shorter). Sales gets 9 of 10 answers; legal gets 4 clauses to check, 1 of them high."
+  },
+  "exec": {
+    "lines": [
+      {
+        "role": "what",
+        "label": "What",
+        "text": "We propose letting Enterprise admins enforce single sign-on for every member of a workspace, so nobody can log in with a password once SSO is switched on.",
+        "source": "We propose letting Enterprise admins enforce single sign-on for every member of a workspace, so nobody can log in with a password once SSO is switched on.",
+        "ref": {
+          "para": "p4",
+          "sentence": "s4.1",
+          "line": 7,
+          "section": "Overview"
+        },
+        "score": 1.36
+      },
+      {
+        "role": "why",
+        "label": "Why",
+        "text": "Security reviews are the top blocker in Enterprise deals: 17 of the 40 deals lost in 2026 cited missing SSO enforcement, worth about $2.9M in annual contract value.",
+        "source": "Security reviews are the top blocker in Enterprise deals: 17 of the 40 deals lost in 2026 cited missing SSO enforcement, worth about $2.9M in annual contract value.",
+        "ref": {
+          "para": "p4",
+          "sentence": "s4.2",
+          "line": 7,
+          "section": "Overview"
+        },
+        "score": 1.17
+      },
+      {
+        "role": "ask",
+        "label": "Ask",
+        "text": "We ask for approval to start the build in January and a decision on the grace period by 10 December.",
+        "source": "We ask for approval to start the build in January and a decision on the grace period by 10 December.",
+        "ref": {
+          "para": "p4",
+          "sentence": "s4.3",
+          "line": 7,
+          "section": "Overview"
+        },
+        "score": 1.31
+      }
+    ],
+    "words": 75,
+    "readingSeconds": 19,
+    "ratio": 4
+  },
+  "sales": {
+    "items": [
+      {
+        "id": "what",
+        "question": "What is it, in one line?",
+        "answer": "We propose letting Enterprise admins enforce single sign-on for every member of a workspace, so nobody can log in with a password once SSO is switched on.",
+        "source": "We propose letting Enterprise admins enforce single sign-on for every member of a workspace, so nobody can log in with a password once SSO is switched on.",
+        "ref": {
+          "para": "p4",
+          "sentence": "s4.1",
+          "line": 7,
+          "section": "Overview"
+        },
+        "confidence": 65
+      },
+      {
+        "id": "who",
+        "question": "Who is it for?",
+        "answer": null,
+        "source": null,
+        "ref": null,
+        "confidence": 0
+      },
+      {
+        "id": "problem",
+        "question": "What problem does it solve?",
+        "answer": "Today admins can connect Okta or Azure AD, but members can still sign in with a password.",
+        "source": "Today admins can connect Okta or Azure AD, but members can still sign in with a password.",
+        "ref": {
+          "para": "p6",
+          "sentence": "s6.1",
+          "line": 11,
+          "section": "Background"
+        },
+        "confidence": 96
+      },
+      {
+        "id": "change",
+        "question": "What changes for customers?",
+        "answer": "Admins can turn on enforcement from the security settings page.",
+        "source": "Admins can turn on enforcement from the security settings page.",
+        "ref": {
+          "para": "p8",
+          "sentence": "s8.1",
+          "line": 15,
+          "section": "Requirements"
+        },
+        "confidence": 94
+      },
+      {
+        "id": "when",
+        "question": "When is it available?",
+        "answer": "Beta for 15 design partners on 13 January, general availability on 24 February 2027.",
+        "source": "Beta for 15 design partners on 13 January, general availability on 24 February 2027.",
+        "ref": {
+          "para": "p19",
+          "sentence": "s19.1",
+          "line": 37,
+          "section": "Rollout"
+        },
+        "confidence": 87
+      },
+      {
+        "id": "price",
+        "question": "How much does it cost?",
+        "answer": "Business customers who want it must upgrade; we will not sell it as a separate add-on.",
+        "source": "Business customers who want it must upgrade; we will not sell it as a separate add-on.",
+        "ref": {
+          "para": "p13",
+          "sentence": "s13.2",
+          "line": 25,
+          "section": "Pricing"
+        },
+        "confidence": 92
+      },
+      {
+        "id": "works-with",
+        "question": "Does it work with the tools customers already use?",
+        "answer": "It works with Okta, Azure AD, Google Workspace and any SAML 2.0 provider.",
+        "source": "It works with Okta, Azure AD, Google Workspace and any SAML 2.0 provider.",
+        "ref": {
+          "para": "p15",
+          "sentence": "s15.1",
+          "line": 29,
+          "section": "Integrations"
+        },
+        "confidence": 90
+      },
+      {
+        "id": "results",
+        "question": "What results can customers expect?",
+        "answer": "We expect to win back at least 25% of security-blocked deals and to reduce password reset tickets from Enterprise customers by 40% within two quarters.",
+        "source": "We expect to win back at least 25% of security-blocked deals and to reduce password reset tickets from Enterprise customers by 40% within two quarters.",
+        "ref": {
+          "para": "p17",
+          "sentence": "s17.1",
+          "line": 33,
+          "section": "Success metrics"
+        },
+        "confidence": 93
+      },
+      {
+        "id": "not",
+        "question": "What does it not do yet?",
+        "answer": "SCIM provisioning is out of scope for this release.",
+        "source": "SCIM provisioning is out of scope for this release.",
+        "ref": {
+          "para": "p15",
+          "sentence": "s15.2",
+          "line": 29,
+          "section": "Integrations"
+        },
+        "confidence": 56
+      },
+      {
+        "id": "safe",
+        "question": "Is customer data safe?",
+        "answer": "Security reviews are the top blocker in Enterprise deals: 17 of the 40 deals lost in 2026 cited missing SSO enforcement, worth about $2.9M in annual contract value.",
+        "source": "Security reviews are the top blocker in Enterprise deals: 17 of the 40 deals lost in 2026 cited missing SSO enforcement, worth about $2.9M in annual contract value.",
+        "ref": {
+          "para": "p4",
+          "sentence": "s4.2",
+          "line": 7,
+          "section": "Overview"
+        },
+        "confidence": 73
+      }
+    ],
+    "answered": 9,
+    "total": 10,
+    "gaps": [
+      "Who is it for?"
+    ]
+  },
+  "legal": {
+    "clauses": [
+      {
+        "severity": "high",
+        "score": 4,
+        "category": "commitments",
+        "label": "Commitments",
+        "categories": [
+          "claims",
+          "commitments"
+        ],
+        "terms": [
+          "guarantee",
+          "99.95%",
+          "service credits"
+        ],
+        "why": [
+          "Absolute wording reads as a guarantee.",
+          "A measurable service commitment.",
+          "Promises money back or credits."
+        ],
+        "text": "We will guarantee 99.95% uptime for SSO login and offer service credits if we miss it.",
+        "ref": {
+          "para": "p21",
+          "sentence": "s21.4",
+          "line": 41,
+          "section": "Risks"
+        },
+        "mitigated": false
+      },
+      {
+        "severity": "medium",
+        "score": 3,
+        "category": "claims",
+        "label": "Claims and promises",
+        "categories": [
+          "claims"
+        ],
+        "terms": [
+          "always"
+        ],
+        "why": [
+          "Absolute wording reads as a guarantee."
+        ],
+        "text": "We will keep one break-glass owner account that can always sign in with a password and recovery codes.",
+        "ref": {
+          "para": "p21",
+          "sentence": "s21.2",
+          "line": 41,
+          "section": "Risks"
+        },
+        "mitigated": false
+      },
+      {
+        "severity": "low",
+        "score": 2,
+        "category": "commitments",
+        "label": "Commitments",
+        "categories": [
+          "commitments"
+        ],
+        "terms": [
+          "within 24 hours"
+        ],
+        "why": [
+          "A measurable service commitment."
+        ],
+        "text": "Members without an SSO identity are signed out within 24 hours and told how to get access.",
+        "ref": {
+          "para": "p9",
+          "sentence": "s9.1",
+          "line": 17,
+          "section": "Requirements"
+        },
+        "mitigated": false
+      },
+      {
+        "severity": "low",
+        "score": 2,
+        "category": "security",
+        "label": "Security",
+        "categories": [
+          "security"
+        ],
+        "terms": [
+          "impersonate"
+        ],
+        "why": [
+          "Widens who can access data."
+        ],
+        "text": "Support staff can impersonate an admin to fix a misconfigured provider.",
+        "ref": {
+          "para": "p21",
+          "sentence": "s21.3",
+          "line": 41,
+          "section": "Risks"
+        },
+        "mitigated": false
+      }
+    ],
+    "high": 1,
+    "medium": 1,
+    "low": 2,
+    "score": 44,
+    "questions": [
+      {
+        "category": "commitments",
+        "label": "Commitments",
+        "question": "Is this a contractual commitment (SLA, credits, refunds), and who signed off on it?"
+      },
+      {
+        "category": "claims",
+        "label": "Claims and promises",
+        "question": "Can we prove this claim, and is it worded so it cannot be read as a guarantee?"
+      },
+      {
+        "category": "security",
+        "label": "Security",
+        "question": "Has security reviewed how this is stored, accessed and logged?"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "kind": "heading",
+      "level": 1,
+      "line": 1,
+      "section": "SSO enforcement for Enterprise workspaces",
+      "text": "SSO enforcement for Enterprise workspaces",
+      "sentences": []
+    },
+    {
+      "id": "p2",
+      "kind": "para",
+      "level": 0,
+      "line": 3,
+      "section": "SSO enforcement for Enterprise workspaces",
+      "text": "Status: Draft · Owner: Identity team · Target: Q1 2027",
+      "sentences": [
+        {
+          "id": "s2.1",
+          "text": "Status: Draft · Owner: Identity team · Target: Q1 2027"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "kind": "heading",
+      "level": 2,
+      "line": 5,
+      "section": "Overview",
+      "text": "Overview",
+      "sentences": []
+    },
+    {
+      "id": "p4",
+      "kind": "para",
+      "level": 0,
+      "line": 7,
+      "section": "Overview",
+      "text": "We propose letting Enterprise admins enforce single sign-on for every member of a workspace, so nobody can log in with a password once SSO is switched on. Security reviews are the top blocker in Enterprise deals: 17 of the 40 deals lost in 2026 cited missing SSO enforcement, worth about $2.9M in annual contract value. We ask for approval to start the build in January and a decision on the grace period by 10 December.",
+      "sentences": [
+        {
+          "id": "s4.1",
+          "text": "We propose letting Enterprise admins enforce single sign-on for every member of a workspace, so nobody can log in with a password once SSO is switched on."
+        },
+        {
+          "id": "s4.2",
+          "text": "Security reviews are the top blocker in Enterprise deals: 17 of the 40 deals lost in 2026 cited missing SSO enforcement, worth about $2.9M in annual contract value."
+        },
+        {
+          "id": "s4.3",
+          "text": "We ask for approval to start the build in January and a decision on the grace period by 10 December."
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "kind": "heading",
+      "level": 2,
+      "line": 9,
+      "section": "Background",
+      "text": "Background",
+      "sentences": []
+    },
+    {
+      "id": "p6",
+      "kind": "para",
+      "level": 0,
+      "line": 11,
+      "section": "Background",
+      "text": "Today admins can connect Okta or Azure AD, but members can still sign in with a password. Admins have to remove passwords by hand, and some have asked us to do it for them through support tickets.",
+      "sentences": [
+        {
+          "id": "s6.1",
+          "text": "Today admins can connect Okta or Azure AD, but members can still sign in with a password."
+        },
+        {
+          "id": "s6.2",
+          "text": "Admins have to remove passwords by hand, and some have asked us to do it for them through support tickets."
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "kind": "heading",
+      "level": 2,
+      "line": 13,
+      "section": "Requirements",
+      "text": "Requirements",
+      "sentences": []
+    },
+    {
+      "id": "p8",
+      "kind": "item",
+      "level": 0,
+      "line": 15,
+      "section": "Requirements",
+      "text": "Admins can turn on enforcement from the security settings page.",
+      "sentences": [
+        {
+          "id": "s8.1",
+          "text": "Admins can turn on enforcement from the security settings page."
+        }
+      ]
+    },
+    {
+      "id": "p9",
+      "kind": "item",
+      "level": 0,
+      "line": 17,
+      "section": "Requirements",
+      "text": "Members without an SSO identity are signed out within 24 hours and told how to get access.",
+      "sentences": [
+        {
+          "id": "s9.1",
+          "text": "Members without an SSO identity are signed out within 24 hours and told how to get access."
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "kind": "item",
+      "level": 0,
+      "line": 19,
+      "section": "Requirements",
+      "text": "Guests and external collaborators are exempt unless the admin includes them.",
+      "sentences": [
+        {
+          "id": "s10.1",
+          "text": "Guests and external collaborators are exempt unless the admin includes them."
+        }
+      ]
+    },
+    {
+      "id": "p11",
+      "kind": "item",
+      "level": 0,
+      "line": 21,
+      "section": "Requirements",
+      "text": "All active sessions and API tokens created with a password are revoked when enforcement starts.",
+      "sentences": [
+        {
+          "id": "s11.1",
+          "text": "All active sessions and API tokens created with a password are revoked when enforcement starts."
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "kind": "heading",
+      "level": 2,
+      "line": 23,
+      "section": "Pricing",
+      "text": "Pricing",
+      "sentences": []
+    },
+    {
+      "id": "p13",
+      "kind": "para",
+      "level": 0,
+      "line": 25,
+      "section": "Pricing",
+      "text": "SSO enforcement is included in the Enterprise plan. Business customers who want it must upgrade; we will not sell it as a separate add-on.",
+      "sentences": [
+        {
+          "id": "s13.1",
+          "text": "SSO enforcement is included in the Enterprise plan."
+        },
+        {
+          "id": "s13.2",
+          "text": "Business customers who want it must upgrade; we will not sell it as a separate add-on."
+        }
+      ]
+    },
+    {
+      "id": "p14",
+      "kind": "heading",
+      "level": 2,
+      "line": 27,
+      "section": "Integrations",
+      "text": "Integrations",
+      "sentences": []
+    },
+    {
+      "id": "p15",
+      "kind": "para",
+      "level": 0,
+      "line": 29,
+      "section": "Integrations",
+      "text": "It works with Okta, Azure AD, Google Workspace and any SAML 2.0 provider. SCIM provisioning is out of scope for this release.",
+      "sentences": [
+        {
+          "id": "s15.1",
+          "text": "It works with Okta, Azure AD, Google Workspace and any SAML 2.0 provider."
+        },
+        {
+          "id": "s15.2",
+          "text": "SCIM provisioning is out of scope for this release."
+        }
+      ]
+    },
+    {
+      "id": "p16",
+      "kind": "heading",
+      "level": 2,
+      "line": 31,
+      "section": "Success metrics",
+      "text": "Success metrics",
+      "sentences": []
+    },
+    {
+      "id": "p17",
+      "kind": "para",
+      "level": 0,
+      "line": 33,
+      "section": "Success metrics",
+      "text": "We expect to win back at least 25% of security-blocked deals and to reduce password reset tickets from Enterprise customers by 40% within two quarters.",
+      "sentences": [
+        {
+          "id": "s17.1",
+          "text": "We expect to win back at least 25% of security-blocked deals and to reduce password reset tickets from Enterprise customers by 40% within two quarters."
+        }
+      ]
+    },
+    {
+      "id": "p18",
+      "kind": "heading",
+      "level": 2,
+      "line": 35,
+      "section": "Rollout",
+      "text": "Rollout",
+      "sentences": []
+    },
+    {
+      "id": "p19",
+      "kind": "para",
+      "level": 0,
+      "line": 37,
+      "section": "Rollout",
+      "text": "Beta for 15 design partners on 13 January, general availability on 24 February 2027.",
+      "sentences": [
+        {
+          "id": "s19.1",
+          "text": "Beta for 15 design partners on 13 January, general availability on 24 February 2027."
+        }
+      ]
+    },
+    {
+      "id": "p20",
+      "kind": "heading",
+      "level": 2,
+      "line": 39,
+      "section": "Risks",
+      "text": "Risks",
+      "sentences": []
+    },
+    {
+      "id": "p21",
+      "kind": "para",
+      "level": 0,
+      "line": 41,
+      "section": "Risks",
+      "text": "Admins could lock themselves out. We will keep one break-glass owner account that can always sign in with a password and recovery codes. Support staff can impersonate an admin to fix a misconfigured provider. We will guarantee 99.95% uptime for SSO login and offer service credits if we miss it.",
+      "sentences": [
+        {
+          "id": "s21.1",
+          "text": "Admins could lock themselves out."
+        },
+        {
+          "id": "s21.2",
+          "text": "We will keep one break-glass owner account that can always sign in with a password and recovery codes."
+        },
+        {
+          "id": "s21.3",
+          "text": "Support staff can impersonate an admin to fix a misconfigured provider."
+        },
+        {
+          "id": "s21.4",
+          "text": "We will guarantee 99.95% uptime for SSO login and offer service credits if we miss it."
+        }
+      ]
+    }
+  ]
+}
